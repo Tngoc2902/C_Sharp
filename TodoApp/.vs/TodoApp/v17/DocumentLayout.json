@@ -1,0 +1,389 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\TodoApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|d:\\c#\\todoapp\\todoapp\\domain\\entities\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\domain\\entities\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|d:\\c#\\todoapp\\todoapp\\domain\\entities\\todoitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\domain\\entities\\todoitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|d:\\c#\\todoapp\\todoapp\\domain\\entities\\notifications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\domain\\entities\\notifications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|d:\\c#\\todoapp\\todoapp\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|d:\\c#\\todoapp\\todoapp\\application\\interfaces\\ientitydatetime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\application\\interfaces\\ientitydatetime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|d:\\c#\\todoapp\\todoapp\\application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|d:\\c#\\todoapp\\todoapp\\domain\\interfaces\\itodorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\domain\\interfaces\\itodorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|d:\\c#\\todoapp\\todoapp\\domain\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\domain\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|d:\\c#\\todoapp\\todoapp\\api\\dtos\\updatetodorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\api\\dtos\\updatetodorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|d:\\c#\\todoapp\\todoapp\\api\\controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\api\\controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|d:\\c#\\todoapp\\todoapp\\api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|d:\\c#\\todoapp\\todoapp\\application\\queries\\gettodosbyuserquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\application\\queries\\gettodosbyuserquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|d:\\c#\\todoapp\\todoapp\\application\\queries\\getsubtasksbyparentidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\application\\queries\\getsubtasksbyparentidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|d:\\c#\\todoapp\\todoapp\\application\\handlers\\createtodohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\application\\handlers\\createtodohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|d:\\c#\\todoapp\\todoapp\\application\\handlers\\deletetodohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\application\\handlers\\deletetodohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|d:\\c#\\todoapp\\todoapp\\application\\handlers\\getsubtasksbyparentidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\application\\handlers\\getsubtasksbyparentidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|d:\\c#\\todoapp\\todoapp\\application\\handlers\\updatetodohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\application\\handlers\\updatetodohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|d:\\c#\\todoapp\\todoapp\\api\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\api\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|d:\\c#\\todoapp\\todoapp\\api\\dtos\\createtodorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\api\\dtos\\createtodorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|d:\\c#\\todoapp\\todoapp\\infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|d:\\c#\\todoapp\\todoapp\\infrastructure\\persistence\\todorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\infrastructure\\persistence\\todorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|d:\\c#\\todoapp\\todoapp\\domain\\enums\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7074691C-47C6-43AA-AD70-D1B056F0ABB0}|TodoApp\\TodoApp.csproj|solutionrelative:todoapp\\domain\\enums\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 385,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Notifications.cs",
+              "DocumentMoniker": "D:\\C#\\TodoApp\\TodoApp\\Domain\\Entities\\Notifications.cs",
+              "RelativeDocumentMoniker": "TodoApp\\Domain\\Entities\\Notifications.cs",
+              "ToolTip": "D:\\C#\\TodoApp\\TodoApp\\Domain\\Entities\\Notifications.cs",
+              "RelativeToolTip": "TodoApp\\Domain\\Entities\\Notifications.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wBUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T03:45:37.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\C#\\TodoApp\\TodoApp\\Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "TodoApp\\Domain\\Entities\\User.cs",
+              "ToolTip": "D:\\C#\\TodoApp\\TodoApp\\Domain\\Entities\\User.cs",
+              "RelativeToolTip": "TodoApp\\Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T03:20:50.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Categories.cs",
+              "DocumentMoniker": "D:\\C#\\TodoApp\\TodoApp\\Domain\\Entities\\Categories.cs",
+              "RelativeDocumentMoniker": "TodoApp\\Domain\\Entities\\Categories.cs",
+              "ToolTip": "D:\\C#\\TodoApp\\TodoApp\\Domain\\Entities\\Categories.cs",
+              "RelativeToolTip": "TodoApp\\Domain\\Entities\\Categories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T03:18:57.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IEntityDateTime.cs",
+              "DocumentMoniker": "D:\\C#\\TodoApp\\TodoApp\\Application\\Interfaces\\IEntityDateTime.cs",
+              "RelativeDocumentMoniker": "TodoApp\\Application\\Interfaces\\IEntityDateTime.cs",
+              "ToolTip": "D:\\C#\\TodoApp\\TodoApp\\Application\\Interfaces\\IEntityDateTime.cs",
+              "RelativeToolTip": "TodoApp\\Application\\Interfaces\\IEntityDateTime.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T03:17:21.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\C#\\TodoApp\\TodoApp\\Application\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "TodoApp\\Application\\Interfaces\\IAuthService.cs",
+              "ToolTip": "D:\\C#\\TodoApp\\TodoApp\\Application\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "TodoApp\\Application\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T03:17:08.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\C#\\TodoApp\\TodoApp\\API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "TodoApp\\API\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\C#\\TodoApp\\TodoApp\\API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "TodoApp\\API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAA5wDQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T02:27:38.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GetTodosByUserQuery.cs",
+              "DocumentMoniker": "D:\\C#\\TodoApp\\TodoApp\\Application\\Queries\\GetTodosByUserQuery.cs",
+              "RelativeDocumentMoniker": "TodoApp\\Application\\Queries\\GetTodosByUserQuery.cs",
+              "ToolTip": "D:\\C#\\TodoApp\\TodoApp\\Application\\Queries\\GetTodosByUserQuery.cs",
+              "RelativeToolTip": "TodoApp\\Application\\Queries\\GetTodosByUserQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T02:27:33.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GetSubTasksByParentIdQuery.cs",
+              "DocumentMoniker": "D:\\C#\\TodoApp\\TodoApp\\Application\\Queries\\GetSubTasksByParentIdQuery.cs",
+              "RelativeDocumentMoniker": "TodoApp\\Application\\Queries\\GetSubTasksByParentIdQuery.cs",
+              "ToolTip": "D:\\C#\\TodoApp\\TodoApp\\Application\\Queries\\GetSubTasksByParentIdQuery.cs",
+              "RelativeToolTip": "TodoApp\\Application\\Queries\\GetSubTasksByParentIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T02:27:32.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateTodoHandler.cs",
+              "DocumentMoniker": "D:\\C#\\TodoApp\\TodoApp\\Application\\Handlers\\CreateTodoHandler.cs",
+              "RelativeDocumentMoniker": "TodoApp\\Application\\Handlers\\CreateTodoHandler.cs",
+              "ToolTip": "D:\\C#\\TodoApp\\TodoApp\\Application\\Handlers\\CreateTodoHandler.cs",
+              "RelativeToolTip": "TodoApp\\Application\\Handlers\\CreateTodoHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T02:27:22.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UpdateTodoHandler.cs",
+              "DocumentMoniker": "D:\\C#\\TodoApp\\TodoApp\\Application\\Handlers\\UpdateTodoHandler.cs",
+              "RelativeDocumentMoniker": "TodoApp\\Application\\Handlers\\UpdateTodoHandler.cs",
+              "ToolTip": "D:\\C#\\TodoApp\\TodoApp\\Application\\Handlers\\UpdateTodoHandler.cs",
+              "RelativeToolTip": "TodoApp\\Application\\Handlers\\UpdateTodoHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T02:27:18.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GetSubTasksByParentIdQueryHandler.cs",
+              "DocumentMoniker": "D:\\C#\\TodoApp\\TodoApp\\Application\\Handlers\\GetSubTasksByParentIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "TodoApp\\Application\\Handlers\\GetSubTasksByParentIdQueryHandler.cs",
+              "ToolTip": "D:\\C#\\TodoApp\\TodoApp\\Application\\Handlers\\GetSubTasksByParentIdQueryHandler.cs",
+              "RelativeToolTip": "TodoApp\\Application\\Handlers\\GetSubTasksByParentIdQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T02:27:02.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DeleteTodoHandler.cs",
+              "DocumentMoniker": "D:\\C#\\TodoApp\\TodoApp\\Application\\Handlers\\DeleteTodoHandler.cs",
+              "RelativeDocumentMoniker": "TodoApp\\Application\\Handlers\\DeleteTodoHandler.cs",
+              "ToolTip": "D:\\C#\\TodoApp\\TodoApp\\Application\\Handlers\\DeleteTodoHandler.cs",
+              "RelativeToolTip": "TodoApp\\Application\\Handlers\\DeleteTodoHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T02:27:01.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "D:\\C#\\TodoApp\\TodoApp\\API\\Mappings\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "TodoApp\\API\\Mappings\\MappingProfile.cs",
+              "ToolTip": "D:\\C#\\TodoApp\\TodoApp\\API\\Mappings\\MappingProfile.cs",
+              "RelativeToolTip": "TodoApp\\API\\Mappings\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T02:26:21.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UpdateTodoRequest.cs",
+              "DocumentMoniker": "D:\\C#\\TodoApp\\TodoApp\\API\\DTOs\\UpdateTodoRequest.cs",
+              "RelativeDocumentMoniker": "TodoApp\\API\\DTOs\\UpdateTodoRequest.cs",
+              "ToolTip": "D:\\C#\\TodoApp\\TodoApp\\API\\DTOs\\UpdateTodoRequest.cs",
+              "RelativeToolTip": "TodoApp\\API\\DTOs\\UpdateTodoRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T02:26:19.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TodoController.cs",
+              "DocumentMoniker": "D:\\C#\\TodoApp\\TodoApp\\API\\Controllers\\TodoController.cs",
+              "RelativeDocumentMoniker": "TodoApp\\API\\Controllers\\TodoController.cs",
+              "ToolTip": "D:\\C#\\TodoApp\\TodoApp\\API\\Controllers\\TodoController.cs",
+              "RelativeToolTip": "TodoApp\\API\\Controllers\\TodoController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAAC0AAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T02:26:14.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ITodoRepository.cs",
+              "DocumentMoniker": "D:\\C#\\TodoApp\\TodoApp\\Domain\\Interfaces\\ITodoRepository.cs",
+              "RelativeDocumentMoniker": "TodoApp\\Domain\\Interfaces\\ITodoRepository.cs",
+              "ToolTip": "D:\\C#\\TodoApp\\TodoApp\\Domain\\Interfaces\\ITodoRepository.cs",
+              "RelativeToolTip": "TodoApp\\Domain\\Interfaces\\ITodoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T02:26:11.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "D:\\C#\\TodoApp\\TodoApp\\Domain\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "TodoApp\\Domain\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "D:\\C#\\TodoApp\\TodoApp\\Domain\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "TodoApp\\Domain\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T02:26:10.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TodoRepository.cs",
+              "DocumentMoniker": "D:\\C#\\TodoApp\\TodoApp\\Infrastructure\\Persistence\\TodoRepository.cs",
+              "RelativeDocumentMoniker": "TodoApp\\Infrastructure\\Persistence\\TodoRepository.cs",
+              "ToolTip": "D:\\C#\\TodoApp\\TodoApp\\Infrastructure\\Persistence\\TodoRepository.cs",
+              "RelativeToolTip": "TodoApp\\Infrastructure\\Persistence\\TodoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T02:26:06.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\C#\\TodoApp\\TodoApp\\Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "TodoApp\\Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "D:\\C#\\TodoApp\\TodoApp\\Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "TodoApp\\Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T02:25:50.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Status.cs",
+              "DocumentMoniker": "D:\\C#\\TodoApp\\TodoApp\\Domain\\Enums\\Status.cs",
+              "RelativeDocumentMoniker": "TodoApp\\Domain\\Enums\\Status.cs",
+              "ToolTip": "D:\\C#\\TodoApp\\TodoApp\\Domain\\Enums\\Status.cs",
+              "RelativeToolTip": "TodoApp\\Domain\\Enums\\Status.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T02:24:41.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TodoItems.cs",
+              "DocumentMoniker": "D:\\C#\\TodoApp\\TodoApp\\Domain\\Entities\\TodoItems.cs",
+              "RelativeDocumentMoniker": "TodoApp\\Domain\\Entities\\TodoItems.cs",
+              "ToolTip": "D:\\C#\\TodoApp\\TodoApp\\Domain\\Entities\\TodoItems.cs",
+              "RelativeToolTip": "TodoApp\\Domain\\Entities\\TodoItems.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T01:53:06.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CreateTodoRequest.cs",
+              "DocumentMoniker": "D:\\C#\\TodoApp\\TodoApp\\API\\DTOs\\CreateTodoRequest.cs",
+              "RelativeDocumentMoniker": "TodoApp\\API\\DTOs\\CreateTodoRequest.cs",
+              "ToolTip": "D:\\C#\\TodoApp\\TodoApp\\API\\DTOs\\CreateTodoRequest.cs",
+              "RelativeToolTip": "TodoApp\\API\\DTOs\\CreateTodoRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T12:45:09.895Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
