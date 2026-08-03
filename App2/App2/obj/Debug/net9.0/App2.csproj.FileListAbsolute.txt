@@ -1,0 +1,4 @@
+C:\Users\ngoctk\source\repos\App2\App2\obj\Debug\net9.0\App2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ngoctk\source\repos\App2\App2\obj\Debug\net9.0\App2.AssemblyInfoInputs.cache
+C:\Users\ngoctk\source\repos\App2\App2\obj\Debug\net9.0\App2.AssemblyInfo.cs
+C:\Users\ngoctk\source\repos\App2\App2\obj\Debug\net9.0\App2.csproj.CoreCompileInputs.cache

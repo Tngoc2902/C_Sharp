@@ -1,0 +1,109 @@
+﻿
+@model AppProject.ViewModels.HomePagedViewModel
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_LayoutPage1.cshtml";
+}
+
+<h2>Index</h2>
+
+<a href="/products/create">Create</a>
+<form class="d-flex flex-row align-items-center flex-wrap" action="/products/index">
+    <label for="search" class="mx-2 my-1">Search</label>
+    <input type="search" class="form-control w-auto" id="search" name="search" placeholder="Search" value="@Model.Search" />
+    <button type="submit" class="btn btn-primary mx-2">Go</button>
+</form>
+<table class="table">
+    <tr>
+        <th>Product ID</th>
+        <th>Product Name</th>
+        <th>Price</th>
+        <th>Date Of Purchase</th>
+        <th>Availability Status</th>
+        <th>Category</th>
+        <th>Brand</th>
+        <th>Active</th>
+        <th>Image</th>
+        <th>Action</th>
+    </tr>
+    @foreach (var item in Model.Products)
+    {
+        <tr>
+            <td>@item.ProductID</td>
+            <td>@item.ProductName</td>
+            <td>@item.Price.Value.ToString("C")</td>
+            <td>@item.DateOfPurchase.Value.ToString("d/MM/yyyy")</td>
+            <td>@item.AvailabilityStatus</td>
+            <td>@item.Category.CategoryName</td>
+            <td>@item.Brand.BrandName</td>
+            <td>@item.Active</td>
+            <td>
+                @if (item.Image != null && item.Image.Length > 0)
+                {
+                    <img src="data:image/png;base64,@Convert.ToBase64String(item.Image)" width="80" height="80" />
+                }
+                else
+                {
+                    <span>No image</span>
+                }
+            </td>
+            <td>
+                <a class="btn btn-warning" href="/products/edit/@item.ProductID">Edit</a>
+                <a type="button" href="#"
+                   class="btn btn-danger"
+                   data-bs-toggle="modal"
+                   data-bs-target="#deleteModal"
+                   data-product-id="@item.ProductID"
+                   data-product-name="@item.ProductName">
+                    Delete
+                </a>
+            </td>
+        </tr>
+    }
+    <tr>
+        <td colspan="9">
+            @{
+                int PrevPage = Model.Page - 1;
+                if (PrevPage > 0) { PrevPage = 1; }
+                int NextPage = Model.Page + 1;
+                if (NextPage > Model.TotalPages) { NextPage = Model.TotalPages; }
+            }
+            <ul class="pagination justify-content-center">
+                <li class="page-item ">
+                    <a class="page-link"
+                       href="/products/index?SortColumn=@Model.SortColumn&IconClass=@Model.IconClass&page=@PrevPage">
+                        Prev
+                    </a>
+                </li>
+                @for (int i = 0; i < Model.TotalPages; i++)
+                {
+                    if (i + 1 == Model.Page)
+                    {
+                        <li class="page-item active">
+                            <a class="page-link"
+                               href="/products/index?SortColumn=@Model.SortColumn&IconClass=@Model.IconClass&page=@(i + 1)">
+                                @(i + 1)
+                            </a>
+                        </li>
+                    }
+                    else
+                    {
+                        <li class="page-item ">
+                            <a class="page-link"
+                               href="/products/index?SortColumn=@Model.SortColumn&IconClass=@Model.IconClass&page=@(i + 1)">
+                                @(i + 1)
+                            </a>
+                        </li>
+                    }
+                }
+                <li class="page-item ">
+                    <a class="page-link"
+                       href="/products/index?SortColumn=@Model.SortColumn&IconClass=@Model.IconClass&page=@NextPage">
+                        Next
+                    </a>
+                </li>
+            </ul>
+
+        </td>
+    </tr>
+</table>

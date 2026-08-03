@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\AppProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC444DEB-02B0-4A22-BD3D-6B5EBFCB0B78}|AppProject\\AppProject.csproj|d:\\c#\\appproject\\appproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC444DEB-02B0-4A22-BD3D-6B5EBFCB0B78}|AppProject\\AppProject.csproj|solutionrelative:appproject\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC444DEB-02B0-4A22-BD3D-6B5EBFCB0B78}|AppProject\\AppProject.csproj|d:\\c#\\appproject\\appproject\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC444DEB-02B0-4A22-BD3D-6B5EBFCB0B78}|AppProject\\AppProject.csproj|solutionrelative:appproject\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC444DEB-02B0-4A22-BD3D-6B5EBFCB0B78}|AppProject\\AppProject.csproj|D:\\C#\\AppProject\\appproject\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC444DEB-02B0-4A22-BD3D-6B5EBFCB0B78}|AppProject\\AppProject.csproj|solutionrelative:appproject\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC444DEB-02B0-4A22-BD3D-6B5EBFCB0B78}|AppProject\\AppProject.csproj|D:\\C#\\AppProject\\appproject\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC444DEB-02B0-4A22-BD3D-6B5EBFCB0B78}|AppProject\\AppProject.csproj|solutionrelative:appproject\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC444DEB-02B0-4A22-BD3D-6B5EBFCB0B78}|AppProject\\AppProject.csproj|D:\\C#\\AppProject\\appproject\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC444DEB-02B0-4A22-BD3D-6B5EBFCB0B78}|AppProject\\AppProject.csproj|solutionrelative:appproject\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 385,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "D:\\C#\\AppProject\\AppProject\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "AppProject\\Controllers\\CategoryController.cs",
+              "ToolTip": "D:\\C#\\AppProject\\AppProject\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "AppProject\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T08:46:25.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\C#\\AppProject\\AppProject\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "AppProject\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\C#\\AppProject\\AppProject\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "AppProject\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAABAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-14T07:32:43.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\C#\\AppProject\\AppProject\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "AppProject\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\C#\\AppProject\\AppProject\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "AppProject\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T03:43:32.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\C#\\AppProject\\AppProject\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "AppProject\\Views\\Products\\Create.cshtml",
+              "ToolTip": "D:\\C#\\AppProject\\AppProject\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "AppProject\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-11T03:51:40.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\C#\\AppProject\\AppProject\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "AppProject\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\C#\\AppProject\\AppProject\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "AppProject\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T09:43:27.216Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

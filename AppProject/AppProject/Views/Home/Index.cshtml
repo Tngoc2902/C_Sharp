@@ -1,0 +1,92 @@
+﻿@model AppProject.ViewModels.HomePagedViewModel
+
+@{
+    ViewBag.Title = "Danh sách sản phẩm";
+    Layout = "~/Views/Shared/_LayoutPage1.cshtml";
+}
+
+<h2>Api List</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Title</th>
+            <th>Price</th>
+            <th>Category</th>
+            <th>Description</th>
+            <th>Images</th>
+
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var product in Model.products)
+        {
+            <tr>
+                <td>@product.id</td>
+                <td>@product.title</td>
+                <td>@product.price</td>
+                <td>@product.category</td>
+                <td>@product.description</td>
+                <td>
+                    @if (product.images != null && product.images.Any())
+                    {
+                        <img src="@product.images.First()" alt="image" width="200" height="200" />
+                    }
+                    else
+                    {
+                        <span>No image</span>
+                    }
+                </td>
+            </tr>
+        }
+        <tr>
+            <td colspan="9">
+                @{
+                    int PrevPage = Model.Page - 1;
+                    if (PrevPage > 0) { PrevPage = 1; }
+                    int NextPage = Model.Page + 1;
+                    if (NextPage > Model.TotalPages) { NextPage = Model.TotalPages; }
+                }
+                <ul class="pagination justify-content-center">
+                    <li class="page-item ">
+                        <a class="page-link"
+                           href="/home/index?SortColumn=@Model.SortColumn&IconClass=@Model.IconClass&page=@PrevPage">
+                            Prev
+                        </a>
+                    </li>
+                    @for (int i = 0; i < Model.TotalPages; i++)
+                    {
+                        if (i + 1 == Model.Page)
+                        {
+                            <li class="page-item active">
+                                <a class="page-link"
+                                   href="/home/index?SortColumn=@Model.SortColumn&IconClass=@Model.IconClass&page=@(i + 1)">
+                                    @(i + 1)
+                                </a>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="page-item ">
+                                <a class="page-link"
+                                   href="/home/index?SortColumn=@Model.SortColumn&IconClass=@Model.IconClass&page=@(i + 1)">
+                                    @(i + 1)
+                                </a>
+                            </li>
+                        }
+                    }
+                    <li class="page-item ">
+                        <a class="page-link"
+                           href="/home/index?SortColumn=@Model.SortColumn&IconClass=@Model.IconClass&page=@NextPage">
+                            Next
+                        </a>
+                    </li>
+                </ul>
+
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+

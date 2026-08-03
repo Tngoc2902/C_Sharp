@@ -1,0 +1,182 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\WebApplication3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E40589-C5C5-42E3-9E3E-940CFB2C5C41}|WebApplication3\\WebApplication3.csproj|d:\\c#\\webapplication3\\webapplication3\\view\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7E40589-C5C5-42E3-9E3E-940CFB2C5C41}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\view\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E40589-C5C5-42E3-9E3E-940CFB2C5C41}|WebApplication3\\WebApplication3.csproj|d:\\c#\\webapplication3\\webapplication3\\controller\\pizzacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7E40589-C5C5-42E3-9E3E-940CFB2C5C41}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\controller\\pizzacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E40589-C5C5-42E3-9E3E-940CFB2C5C41}|WebApplication3\\WebApplication3.csproj|d:\\c#\\webapplication3\\webapplication3\\services\\pizzaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7E40589-C5C5-42E3-9E3E-940CFB2C5C41}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\services\\pizzaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E40589-C5C5-42E3-9E3E-940CFB2C5C41}|WebApplication3\\WebApplication3.csproj|d:\\c#\\webapplication3\\webapplication3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F7E40589-C5C5-42E3-9E3E-940CFB2C5C41}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E40589-C5C5-42E3-9E3E-940CFB2C5C41}|WebApplication3\\WebApplication3.csproj|d:\\c#\\webapplication3\\webapplication3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7E40589-C5C5-42E3-9E3E-940CFB2C5C41}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E40589-C5C5-42E3-9E3E-940CFB2C5C41}|WebApplication3\\WebApplication3.csproj|d:\\c#\\webapplication3\\webapplication3\\controller\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7E40589-C5C5-42E3-9E3E-940CFB2C5C41}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\controller\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E40589-C5C5-42E3-9E3E-940CFB2C5C41}|WebApplication3\\WebApplication3.csproj|d:\\c#\\webapplication3\\webapplication3\\models\\pizza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7E40589-C5C5-42E3-9E3E-940CFB2C5C41}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\models\\pizza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E40589-C5C5-42E3-9E3E-940CFB2C5C41}|WebApplication3\\WebApplication3.csproj|d:\\c#\\webapplication3\\webapplication3\\view\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F7E40589-C5C5-42E3-9E3E-940CFB2C5C41}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\view\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E40589-C5C5-42E3-9E3E-940CFB2C5C41}|WebApplication3\\WebApplication3.csproj|d:\\c#\\webapplication3\\webapplication3\\models\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7E40589-C5C5-42E3-9E3E-940CFB2C5C41}|WebApplication3\\WebApplication3.csproj|solutionrelative:webapplication3\\models\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 385,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\C#\\WebApplication3\\WebApplication3\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplication3\\appsettings.json",
+              "ToolTip": "D:\\C#\\WebApplication3\\WebApplication3\\appsettings.json",
+              "RelativeToolTip": "WebApplication3\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-25T08:53:10.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\C#\\WebApplication3\\WebApplication3\\Controller\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Controller\\WeatherForecastController.cs",
+              "ToolTip": "D:\\C#\\WebApplication3\\WebApplication3\\Controller\\WeatherForecastController.cs",
+              "RelativeToolTip": "WebApplication3\\Controller\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T06:40:15.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\C#\\WebApplication3\\WebApplication3\\View\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication3\\View\\Home\\Index.cshtml",
+              "ToolTip": "D:\\C#\\WebApplication3\\WebApplication3\\View\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebApplication3\\View\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-14T04:02:14.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\C#\\WebApplication3\\WebApplication3\\View\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebApplication3\\View\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\C#\\WebApplication3\\WebApplication3\\View\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebApplication3\\View\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-14T03:59:51.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PizzaController.cs",
+              "DocumentMoniker": "D:\\C#\\WebApplication3\\WebApplication3\\Controller\\PizzaController.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Controller\\PizzaController.cs",
+              "ToolTip": "D:\\C#\\WebApplication3\\WebApplication3\\Controller\\PizzaController.cs",
+              "RelativeToolTip": "WebApplication3\\Controller\\PizzaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T03:52:18.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C#\\WebApplication3\\WebApplication3\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Program.cs",
+              "ToolTip": "D:\\C#\\WebApplication3\\WebApplication3\\Program.cs",
+              "RelativeToolTip": "WebApplication3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T03:47:48.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PizzaService.cs",
+              "DocumentMoniker": "D:\\C#\\WebApplication3\\WebApplication3\\Services\\PizzaService.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Services\\PizzaService.cs",
+              "ToolTip": "D:\\C#\\WebApplication3\\WebApplication3\\Services\\PizzaService.cs",
+              "RelativeToolTip": "WebApplication3\\Services\\PizzaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T03:44:01.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Pizza.cs",
+              "DocumentMoniker": "D:\\C#\\WebApplication3\\WebApplication3\\Models\\Pizza.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Models\\Pizza.cs",
+              "ToolTip": "D:\\C#\\WebApplication3\\WebApplication3\\Models\\Pizza.cs",
+              "RelativeToolTip": "WebApplication3\\Models\\Pizza.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T03:42:57.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\C#\\WebApplication3\\WebApplication3\\Models\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WebApplication3\\Models\\WeatherForecast.cs",
+              "ToolTip": "D:\\C#\\WebApplication3\\WebApplication3\\Models\\WeatherForecast.cs",
+              "RelativeToolTip": "WebApplication3\\Models\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T03:32:34.22Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

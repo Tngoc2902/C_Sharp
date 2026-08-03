@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\WebApplication4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21A5B9C5-46D0-4136-AF85-191FE5946111}|WebApplication4\\WebApplication4.csproj|d:\\c#\\webapplication4\\webapplication4\\controllers\\productsystemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21A5B9C5-46D0-4136-AF85-191FE5946111}|WebApplication4\\WebApplication4.csproj|solutionrelative:webapplication4\\controllers\\productsystemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21A5B9C5-46D0-4136-AF85-191FE5946111}|WebApplication4\\WebApplication4.csproj|d:\\c#\\webapplication4\\webapplication4\\models\\productionsystem\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21A5B9C5-46D0-4136-AF85-191FE5946111}|WebApplication4\\WebApplication4.csproj|solutionrelative:webapplication4\\models\\productionsystem\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21A5B9C5-46D0-4136-AF85-191FE5946111}|WebApplication4\\WebApplication4.csproj|d:\\c#\\webapplication4\\webapplication4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21A5B9C5-46D0-4136-AF85-191FE5946111}|WebApplication4\\WebApplication4.csproj|solutionrelative:webapplication4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21A5B9C5-46D0-4136-AF85-191FE5946111}|WebApplication4\\WebApplication4.csproj|d:\\c#\\webapplication4\\webapplication4\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21A5B9C5-46D0-4136-AF85-191FE5946111}|WebApplication4\\WebApplication4.csproj|solutionrelative:webapplication4\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21A5B9C5-46D0-4136-AF85-191FE5946111}|WebApplication4\\WebApplication4.csproj|d:\\c#\\webapplication4\\webapplication4\\controllers\\apiset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21A5B9C5-46D0-4136-AF85-191FE5946111}|WebApplication4\\WebApplication4.csproj|solutionrelative:webapplication4\\controllers\\apiset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 489,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Products.cs",
+              "DocumentMoniker": "D:\\C#\\WebApplication4\\WebApplication4\\Models\\ProductionSystem\\Products.cs",
+              "RelativeDocumentMoniker": "WebApplication4\\Models\\ProductionSystem\\Products.cs",
+              "ToolTip": "D:\\C#\\WebApplication4\\WebApplication4\\Models\\ProductionSystem\\Products.cs*",
+              "RelativeToolTip": "WebApplication4\\Models\\ProductionSystem\\Products.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T09:12:16.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C#\\WebApplication4\\WebApplication4\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication4\\Program.cs",
+              "ToolTip": "D:\\C#\\WebApplication4\\WebApplication4\\Program.cs",
+              "RelativeToolTip": "WebApplication4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T09:12:05.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\C#\\WebApplication4\\WebApplication4\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WebApplication4\\WeatherForecast.cs",
+              "ToolTip": "D:\\C#\\WebApplication4\\WebApplication4\\WeatherForecast.cs",
+              "RelativeToolTip": "WebApplication4\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T09:12:04.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApiSet.cs",
+              "DocumentMoniker": "D:\\C#\\WebApplication4\\WebApplication4\\Controllers\\ApiSet.cs",
+              "RelativeDocumentMoniker": "WebApplication4\\Controllers\\ApiSet.cs",
+              "ToolTip": "D:\\C#\\WebApplication4\\WebApplication4\\Controllers\\ApiSet.cs",
+              "RelativeToolTip": "WebApplication4\\Controllers\\ApiSet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T08:18:33.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductSystemController.cs",
+              "DocumentMoniker": "D:\\C#\\WebApplication4\\WebApplication4\\Controllers\\ProductSystemController.cs",
+              "RelativeDocumentMoniker": "WebApplication4\\Controllers\\ProductSystemController.cs",
+              "ToolTip": "D:\\C#\\WebApplication4\\WebApplication4\\Controllers\\ProductSystemController.cs*",
+              "RelativeToolTip": "WebApplication4\\Controllers\\ProductSystemController.cs*",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T08:16:33.82Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

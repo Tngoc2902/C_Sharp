@@ -1,0 +1,79 @@
+﻿@model AppProject.ViewModels.ProductsFormViewModel
+
+@{
+    ViewBag.Title = "Edit";
+    Layout = "~/Views/Shared/_LayoutPage1.cshtml";
+}
+<h2>Edit</h2>
+
+<form action="/products/edit/@Model.Product.ProductID" method="post">
+    <input type="hidden" name="ProductID" value="@Model.Product.ProductID" />
+    <div class="row">
+        <div class="col-md-6">
+            <label for="ProductName">Product Name</label>
+            <input type="text" class="form-control" name="ProductName" value="@Model.Product.ProductName" placeholder="Product Name" />
+        </div>
+        <div class="col-md-6">
+            <label for="Price">Price</label>
+            <input type="text" class="form-control" name="Price" value="@Model.Product.Price" placeholder="Price" />
+        </div>
+        <div class="col-md-6">
+            <label for="DateOfPurchase">Date of Purchase</label>
+            <input type="date" class="form-control" name="DateOfPurchase"
+                   value="@(Model.Product.DateOfPurchase?.ToString("yyyy-MM-dd") ?? "")" placeholder="Date Of Purchase" />
+
+        </div>
+        <div class="col-md-6">
+            <label for="AvailabilityStatus">Availability Status</label>
+            <select class="form-control" name="AvailabilityStatus" id="AvailabilityStatus">
+                @if (Model.Product.AvailabilityStatus == "Out Of Stock")
+                {
+                    <option value="outofstock" selected>Out Of Stock</option>
+                    <option value="instock">In Stock</option>
+                }
+                else
+                {
+                    <option value="outofstock">Out Of Stock</option>
+                    <option value="instock" selected>In Stock</option>
+
+                }
+            </select>
+        </div>
+        <div class="col-md-6">
+            <label for="CategoryID">Category ID</label>
+            <select class="form-control" name="CategoryID" id="CategoryID">
+                @foreach (var cat in Model.Categories)
+                {
+                    <option value="@cat.CategoryID" @(cat.CategoryID == Model.Product.CategoryID ? "selected" : "")>
+                        @cat.CategoryName
+                    </option>
+                }
+            </select>
+        </div>
+        <div class="col-md-6">
+            <label for="BrandID">Brand ID</label>
+            <select class="form-control" name="BrandID" id="BrandID">
+                @foreach (var brand in Model.Brands)
+                {
+                    <option value="@brand.BrandID" @(brand.BrandID == Model.Product.BrandID ? "selected" : "")>
+                        @brand.BrandName
+                    </option>
+                }
+
+            </select>
+        </div>
+        <div class="col-md-6">
+            <label for="imageFile">Image</label>
+            <input type="image" name="imageFile" class="imageFile" value="@Model.Product.Image" placeholder="Image" />
+        </div>
+
+        <div class="row">
+            <div class="mx-3 form-check">
+                <input type="checkbox" class="form-check-input" name="Active" value="true" checked="@Model.Product.Active" />
+                <label class="form-check-label" for="Active">Active</label>
+            </div>
+        </div>
+    </div>
+    <button class="btn btn-success" type="submit">Save</button>
+    <a href="/products" class="btn btn-danger">Cancel</a>
+</form>
